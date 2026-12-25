@@ -49,7 +49,7 @@ struct GlobalArgs {
     name: Option<String>,
 
     /// Target a named group from groups.toml. Format: a [groups] table mapping each
-    /// name to a list, e.g. `kitchen = ["Freezer", "Dishwasher", "10.10.20.5"]`.
+    /// name to a list, e.g. `kitchen = ["Freezer", "Dishwasher", "198.51.100.5"]`.
     #[arg(long, short = 'g', global = true)]
     group: Option<String>,
 

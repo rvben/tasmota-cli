@@ -39,7 +39,7 @@ fn load_groups(path: &Path) -> Result<GroupsFile> {
             message: format!(
                 "parsing {}: {e}\nexpected a [groups] table mapping each name to a list \
                  of device names or IPs, e.g.:\n\n[groups]\nkitchen = [\"Freezer\", \
-                 \"Dishwasher\", \"10.10.20.5\"]",
+                 \"Dishwasher\", \"198.51.100.5\"]",
                 path.display()
             ),
         }),

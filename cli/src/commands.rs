@@ -342,7 +342,7 @@ pub async fn discover(ctx: &Ctx, range: Option<String>, concurrency: usize) -> R
         OutputFormat::Text if found.is_empty() => format!(
             "no Tasmota devices found in {cidr}\n\
              (if your devices are on another subnet, pass --range <CIDR>, \
-             e.g. --range 10.0.0.0/24)"
+             e.g. --range 203.0.113.0/24)"
         ),
         OutputFormat::Text => render::discovered(&found),
     }))
